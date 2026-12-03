@@ -30,11 +30,11 @@ flowchart LR
 
 ## Screenshots
 
-![E-commerce dashboard screenshot](readme/Screenshot%20From%202026-12-03%2023-38-04.png)
+![E-commerce dashboard screenshot](screenshots/Screenshot%20From%202026-12-03%2023-38-04.png)
 
-![E-commerce dashboard screenshot](readme/Screenshot%20From%202026-12-03%2023-39-51.png)
+![E-commerce dashboard screenshot](screenshots/Screenshot%20From%202026-12-03%2023-39-51.png)
 
-![E-commerce dashboard screenshot](readme/Screenshot%20From%202026-12-03%2023-40-01.png)
+![E-commerce dashboard screenshot](screenshots/Screenshot%20From%202026-12-03%2023-40-01.png)
 
 ## How to Run Locally
 
