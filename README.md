@@ -14,3 +14,12 @@ flowchart LR
     C --> G[PostgreSQL<br/>Docker Warehouse]
     G --> H[SQL Analytical Views<br/>CTEs & Window Functions]
     H --> I[Apache Superset<br/>Executive KPI Dashboard]
+```
+
+## Screenshots
+
+![E-commerce dashboard screenshot](readme/Screenshot%20From%202026-12-03%2023-38-04.png)
+
+![E-commerce dashboard screenshot](readme/Screenshot%20From%202026-12-03%2023-39-51.png)
+
+![E-commerce dashboard screenshot](readme/Screenshot%20From%202026-12-03%2023-40-01.png)
